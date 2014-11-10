@@ -1,7 +1,9 @@
 This workshop is intended to help guide you from a simple Azure Websites deployment to a much more robust workflow ready to handle real-world applications.
 
-(These need to link to yet-to-be-created wiki pages)
+Each of the steps should be performed in the proper sequence. Since this was prepared for a one-day workshop, the flow is assumed to work from beginning to end. 
 
+1. Prerequisites
+1. Setup
 1. [Deployment](https://github.com/justazure/ProductionReadyWebsitesWorkshop/wiki/Deployment)
 1. Configuration
 1. Production Support
