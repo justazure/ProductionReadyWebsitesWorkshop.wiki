@@ -10,7 +10,6 @@ The focus of this series is going to be on implementing features available to Az
 
 1. Name the website SimpleWebsite 
 > Technically the name is not required to be SimpleWebsite, but the instructions will line up better if you leave the name as SimpleWebsite
-
 ![](https://github.com/justazure/ProductionReadyWebsitesWorkshop/blob/master/images/NewProjectName.png)
 
 1. Default should be set to MVC project with the other options turned off. If your defaults have changed based on your usage or settings, update your dialog to look like the one below.
