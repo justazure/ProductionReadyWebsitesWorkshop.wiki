@@ -9,3 +9,4 @@ The elements of this hands on lab were developed with the following tools and ve
 - [git](https://windows.github.com/) 
 
 
+[Next -> Setup](https://github.com/justazure/ProductionReadyWebsitesWorkshop/wiki/Setup)
