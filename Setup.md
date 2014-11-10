@@ -3,4 +3,4 @@ The focus of this series is going to be on implementing features available to Az
 Open Visual Studio 2013
 
 
-![](https://github.com/justazure/productionreadywebsitesworkship/images/filenewproject.png)
+![](https://github.com/justazure/productionreadywebsitesworkship/blob/master/images/filenewproject.png)
