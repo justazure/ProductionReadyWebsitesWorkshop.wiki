@@ -6,3 +6,5 @@ Open Visual Studio 2013
 ![](https://github.com/justazure/ProductionReadyWebsitesWorkshop/blob/master/images/FileNewProject.png)
 
 ![](https://github.com/justazure/ProductionReadyWebsitesWorkshop/blob/master/images/NewWebApplication.png)
+
+![](https://github.com/justazure/ProductionReadyWebsitesWorkshop/blob/master/images/NewProjectName.png)
