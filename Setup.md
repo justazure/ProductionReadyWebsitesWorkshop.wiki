@@ -10,3 +10,7 @@ Open Visual Studio 2013
 ![](https://github.com/justazure/ProductionReadyWebsitesWorkshop/blob/master/images/NewProjectName.png)
 
 ![](https://github.com/justazure/ProductionReadyWebsitesWorkshop/blob/master/images/NewMVCProject.png)
+I know you are tempted to hook up the Azure integration right now inside of Visual Studio, please do not do that right now. We will be leveraging capabilities not exposed through Visual Studio (in the current version).
+
+
+
