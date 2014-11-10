@@ -1,1 +1,6 @@
-setup here
+The focus of this series is going to be on implementing features available to Azure Websites and not the authoring of web applications themselves. This will allow you to focus on exactly what impact these feature have on your project. This also allows us to start very simply with the website created through File->New Project for the purposes of these exercises.
+
+Open Visual Studio 2013
+
+
+![](https://github.com/justazure/productionreadywebsitesworkship/images/filenewproject.png)
