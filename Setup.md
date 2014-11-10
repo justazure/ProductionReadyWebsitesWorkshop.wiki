@@ -27,8 +27,8 @@ The focus of this workshop is going to be on implementing features available to 
     1. Add Visual Studio to the list of options
     1. Click Generate
     1. Copy the contents of that window to a file called .gitignore in the SimpleWebsite directory
-  1. git add .  (you should see 76 files added)
-  1. git commit -m "initial repository"
+  1. `git add .`  (you should see 76 files added)
+  1. `git commit -m "initial repository"`
 
 
 
