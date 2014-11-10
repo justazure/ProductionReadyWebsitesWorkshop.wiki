@@ -2,7 +2,7 @@ This workshop is intended to help guide you from a simple Azure Websites deploym
 
 (These need to link to yet-to-be-created wiki pages)
 
-1. Deployment
+1. [Deployment](github.com/justazure/ProductionReadyWebsitesWorkshop/wiki/Deployment)
 1. Configuration
 1. Production Support
 1. Resiliency
