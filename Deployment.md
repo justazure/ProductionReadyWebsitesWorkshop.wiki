@@ -13,9 +13,11 @@ Deployment instructions
   ![](https://github.com/justazure/ProductionReadyWebsitesWorkshop/blob/master/images/RunningWebsite.png)
 
 1. Click Dashboard from the menu.
+
   ![](https://github.com/justazure/ProductionReadyWebsitesWorkshop/blob/master/images/ClickDashboard.png)
 
 1. Note the quick glance panel on the right side. Select Setup deployment from source control from this menu.
+
   ![](https://github.com/justazure/ProductionReadyWebsitesWorkshop/blob/master/images/ClickSetupDeployment.png)
 
 1. Change the select to Local Git Repository.
