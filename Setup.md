@@ -25,6 +25,7 @@ The focus of this workshop is going to be on implementing features available to 
   1. Before adding the files from the project, set up a reasonable .gitignore file
     1. In a browser, visit gitignore.io
     1. Add Visual Studio to the list of options
+       ![](https://github.com/justazure/ProductionReadyWebsitesWorkshop/blob/master/images/gitignoreio.png)
     1. Click Generate
     1. Copy the contents of that window to a file called .gitignore in the SimpleWebsite directory
   1. `git add .`  (you should see 76 files added)
