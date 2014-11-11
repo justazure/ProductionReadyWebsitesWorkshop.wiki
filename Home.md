@@ -5,6 +5,7 @@ Each of the steps should be performed in the proper sequence. Since this was pre
 1. [Prerequisites](https://github.com/justazure/ProductionReadyWebsitesWorkshop/wiki/Prerequisites)
 1. [Setup](https://github.com/justazure/ProductionReadyWebsitesWorkshop/wiki/Setup)
 1. [Deployment](https://github.com/justazure/ProductionReadyWebsitesWorkshop/wiki/Deployment)
+1. [Staging Slots](https://github.com/justazure/ProductionReadyWebsitesWorkshop/wiki/Staging-Slots)
 1. Configuration
 1. Production Support
 1. Resiliency
