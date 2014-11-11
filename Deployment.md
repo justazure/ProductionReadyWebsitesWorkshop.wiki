@@ -25,3 +25,6 @@ Deployment instructions
 
 1. Once the repository is setup on the Azure site, copy the command to add the remote to your local repository. The earlier steps described on this page have already been performed on your machine. We just need to add the remote.
   ![](https://github.com/justazure/ProductionReadyWebsitesWorkshop/blob/master/images/CopyAddRemoteCommand.png)
+
+1. `git push azure master
+
