@@ -3,9 +3,10 @@ Deployment instructions
 1. Click New in the lower left corner. Select Compute, Website, and Quick Create.
 ![](https://github.com/justazure/ProductionReadyWebsitesWorkshop/blob/master/images/CreateNewWebsite.png)
 
-1. Give the website a name of EastSimpleWebsiteNNN (where NNN is something to make your url different from everyone else doing the workshop). If you do not have a Free tier hosting plan in East US, select create new web hosting plan and make one during the creation process.
+1. Give the website a name of EastSimpleWebsiteNNN. If you do not have a Free tier hosting plan in East US, select create new web hosting plan and make one during the creation process.
   ![](https://github.com/justazure/ProductionReadyWebsitesWorkshop/blob/master/images/WebSiteName.png)
   > NNN represents something that makes your url different from everyone else working through this workshop.
+
   > We are just starting out on the free tier for now, we will need to bump that up for some of the features we will be adding later in the workshop.
 
 1. Click on the web site name on the left side. 
