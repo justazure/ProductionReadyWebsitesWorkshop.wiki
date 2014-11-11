@@ -28,3 +28,5 @@ Deployment instructions
 
 1. `git push azure master`
 
+
+[Next -> Staging Slots](https://github.com/justazure/ProductionReadyWebsitesWorkshop/wiki/Staging-Slots)
