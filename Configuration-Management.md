@@ -15,6 +15,26 @@ Make the location available to the view
 `ViewBag.Location = ConfigurationManager.AppSettings["location"];`
 
 1. Edit the Index.cshtml file in the Views/Home directory. Add the following line just below the `<h1>` containing ASP.NET.
+
 `<p> Location: @ViewBag.Location </p>`
 
+1. Validate by running locally
+  1. You should see Location: development in the hero box at the top of the page
 
+Endpoint deployment
+_____
+1. `git st` should indicate there are 3 files changed. Web.config, HomeController.cs, and Index.cshtml should all show a modified status
+
+1. `git commit -a -m "add location configuration setting"
+
+1. Deploy to both staging slots
+  1. `git push staging-east master`
+  1. `git push staging-west master`
+
+1. Swap the staging slots into production
+  1. `azure site swap -q EastSimpleWebsiteNNN
+  1. `azure site swap -q WestSimpleWebstieNNN
+> These last couple steps make good candidates to add to your list of scripts used to make your job easier. 
+
+
+> This would be a good point to create a script that executes this operation
