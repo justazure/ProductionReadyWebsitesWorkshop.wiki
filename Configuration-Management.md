@@ -34,7 +34,37 @@ _____
 1. Swap the staging slots into production
   1. `azure site swap -q EastSimpleWebsiteNNN
   1. `azure site swap -q WestSimpleWebstieNNN
-> These last couple steps make good candidates to add to your list of scripts used to make your job easier. 
+
+> These last couple steps make good candidates to add to your list of scripts used to make your job easier. Make sure to check for error conditions in the scripting language of your choice
 
 
-> This would be a good point to create a script that executes this operation
+The problem that you will now see is that when you visit either of your endpoints, the location will be listed as development. Azure websites includes an awesome feature that will override entries in either appsettings or connectionstrings with values from the portal.
+> An important side effect of this is that your web.config files should contain only connection strings needed for local development. Only the portal and those with access to the portal need to know production credentials. Many aspects of web.config transforms are not needed with this feature. Unfortunately, the portal cannot handle things like custom config sections, so the need is not eliminated entirely
+
+1. Visit each of the endpoints as well as their staging slot and enter the configure tab on menu
+1. Scroll down to the app settings area
+1. add an entry with key of location and a value that lets you know where the code is running
+  1. East Production
+  1. East Staging
+  1. West Production
+  1. West Staging
+
+1. Hit the save button on the bottom toolbar.
+
+
+Validating Traffic Manager
+_______
+1. Select your primary endpoint from the list of websites. I chose EastSimpleWebsiteNNN as my primary.
+
+1. Select Stop from the toolbar at the bottom of the screen.
+
+1. Once the site has been stopped visit your traffic manager link (SimpleWebsiteNNN.trafficmanager.net)
+  1. verify that the secondary location is being served
+
+
+
+
+
+
+
+
