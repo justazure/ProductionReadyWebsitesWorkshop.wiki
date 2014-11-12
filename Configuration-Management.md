@@ -14,7 +14,7 @@ Make the location available to the view
 
 `ViewBag.Location = ConfigurationManager.AppSettings["location"];`
 
-1. Edit the Index.cshtml file in the Views/Home directory. Add the following line just below the <h1> containing ASP.NET.
+1. Edit the Index.cshtml file in the Views/Home directory. Add the following line just below the `<h1>` containing ASP.NET.
 `<p> Location: @ViewBag.Location </p>`
 
 
