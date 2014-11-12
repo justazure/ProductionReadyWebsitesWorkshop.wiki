@@ -11,11 +11,43 @@ This is an iis log file in w3c log file format. You can use a tool like log pars
 
 
 Detailed error messages.
-First turn on this feature. The output from this option is only stored on file file system. We will did into that in just a bit.
-Next we need to make the site fail. So paste in a co-workers code….no, no, not that way. Open up that index action on the home controller and add the following line after the three trace statements that you added earlier.
-throw new InvalidOperationException(“You broke it!”);
+First turn on this feature. The output from this option is only stored on file file system. We will dig into that in just a bit.
+Next we need to make the site fail. So paste in a co-workers code….no, no, not that way. Open up the about action on the home controller and add the following line.
+`throw new InvalidOperationException(“You broke it!”);`
 
-push that code
-git add .
-git ci -m “add a new exception”
-git push azure master
+git commit -am “add a new exception”
+git push staging-east master
+git push staging-west master
+azure site swap -q EastSimpleWebsiteNNN
+azure site swap -q WestSimpleWebsiteNNN
+
+
+Visit the configuration page of your primary website.
+Turn on the detailed error messages in the site diagnostic section of configuration.
+Select save at the bottom of the screen
+Visit the website. Either the traffic manager url or by visiting the primary website directly.
+Click the about link. You should see an error page
+Visit the kudu console for the primary website
+From the debug console window select PowerShell
+Click on the LogFiles Directory
+Click on the DetailedErrors Directory
+You should see and ErrorPage.....html
+Click the download link next to the ErrorPage
+> Note that this will give you a bit more information about the error, but not the full stack trace you might be looking for. We will configure that now
+
+Visit the configuration page for your primary website
+Turn on the failed request tracing option in the site diagnostic section
+Select save from the menu at the bottom of the screen
+Navigate to the About page once more to generate the error
+Return to the Kudu console for the primary website
+From the debug console window select PowerShell
+Click on the LogFiles Directory
+There will be a folder starting with W3SVC. Click it.
+Download the file fitting the pattern fr.*.xml
+This should render the xml file using the xsl file in the same folder. (At least it works that way in chrome)
+This error message goes deep into the lifecycle of the request as it passes through IIS
+
+
+
+
+
