@@ -61,6 +61,14 @@ _______
 1. Once the site has been stopped visit your traffic manager link (SimpleWebsiteNNN.trafficmanager.net)
   1. verify that the secondary location is being served
 
+1. Select your primary endpoint from the list of websites.
+
+1. Select Start from the toolbar at the bottom of the screen
+
+1. You will need to wait for the TTL timeout configured in traffic manager to test that the primary location is served again. If you left the defaults in place, this will be set at 300 seconds.
+
+
+
 
 
 
