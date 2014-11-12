@@ -6,6 +6,77 @@ _____
 1. Visit the portal
 
 1. Click New, Compute, Website, Quick Create
+(image captured)
+
+1. Create the new website
+  1. Set the site name to WestSimpleWebsiteNNN
+  1. Add this website to a standard hosting plan in the West US Location. (You can set it up as a free hosting plan. In the next step we will be adding the staging slot which will require the standard hosting plan. )
+  > This is the same process we followed to create EastSimpleWebsiteNNN
+
+1. Once the website is created. Click on the website name in the list of websites.
+(image captured)
+
+1. Click on the dashboard tab for the website.
+
+1. Select Add a new deployment slot from the quick glance menu
+  1. Name the slot staging
+  
+1. Expand the WestSimplesiteNNN to expose the staging slot
+
+1. Select the staging slot
+
+1. Select the dashboard for the staging slot
+
+1. Select setup deployment from source control from the quick glance menu and choose local git repository
+  1. Copy the git command for adding the remote to the clipboard
+  1. Paste into an editor and change the remote name to staging-west
+  > git remote add staging-west https://dburtonaz@westsimplewebsite-staging.scm.azurewebsites.net:443/WestSimpleWebsite.git
+
+1. Deploy to staging
+  1. Return to the command line in the directory that is the root of the repository. (This should also be the folder that contains the .sln file)
+  1. execute `git push staging-west master`
+
+1. Select WestSimpleWebsiteNNN from the list of websites
+
+1. Select swap from the menu at the bottom to push the staging deployment to production.
+
+
+Setup Traffic Manager
+_____
+
+1. Select Traffic manager from the list of Azure services on the left
+(image captured)
+
+1. Select Create a Traffic Manager Profile
+
+1. Set the DNS prefix to SimpleWebsiteNNN and change the Load Balancing Method to Failover
+
+1. Select the profile SimpleWebsiteNNN from the list of profiles
+
+1. Select the Endpoints menu item
+
+1. Select Add Endpoint
+  1. Change the Service type to Website
+  1. Select eastsimplewebsiteNNN and westsimplewebsiteNNN from the list
+
+1. Select Configure menu item
+  1. Ensure that the order is set correctly in the load balancing settings
+(image captured)
+
+1. Note the domain name indicated at the top of the configuration page. This is the domain that you will need to provide a cname map to for setting up a custom domain.
+> SimpleWebsiteNNN.trafficmanager.net
+
+
+
+
+
+
+
+
+
+
+1. Select  
+
 
 
 
