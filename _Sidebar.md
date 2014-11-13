@@ -8,7 +8,7 @@
 1. [[Deployment]]
 1. [[Staging Slots]]
 
-##Stuff##
+##Infrastructure##
 1. [[Traffic Manager]]
 1. [[Configuration Management]]
 
