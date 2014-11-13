@@ -4,7 +4,9 @@ Initially we want to have some setting that will work for local development. Her
 
 ####Add a location configuration variable####
 1. Add an appsetting to the webconfig to indicate location
+  
   `<add key="location" value="development"/>`
+  
   > This will be our default value for this setting. We will have overrides for each environment
 
 ####Make the location available to the view####
