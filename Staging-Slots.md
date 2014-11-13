@@ -60,7 +60,7 @@
 
 ###Cleanup - Optional###
 
-Remove git repository from the production deployment slot
+Remove the ability to deploy directly to production.
 
 1. Select the EastSimpleSite from the menu on the left
 
