@@ -1,7 +1,9 @@
 Your log information is just one category of information that you want to see from your running website. Logging is a good way to output information about what is going on in your application. Another category of information relates more to what is going on inside of your web server. 
 
 1. Visit the configuration tab of you primary website
+
 1. Scroll to the site diagnostics section
+
 1. Turn on storage under the web server logging entry
 
    > The blob name will be populated with your website name prefixed with “wawssitelogblob”. Just like with table name earlier, this is probably invalid. Convert all of the upper case letters to lower case and hit the checkbox to continue.
@@ -12,6 +14,7 @@ Inside of the blob container you specified you will find blobs with the pattern 
 > This is an iis log file in w3c log file format. 
 
 1. Open the blob container in Visual Studio to view the file
+
 1. Alternatively, and much more realistically, you will want to download these log files. Once downloaded the file can be opened in with Log Parser or Log Parser Studio. This will give you the option of loading up several log files and running some queries against the data.
 
   > Once again, 3rd party tools like Azure Management Studio provide functionality that will allow you to do things like filter the blobs to those that were created within a specified date range. When tracking down problems with higher volume of information, these tools will make you much more productive.
