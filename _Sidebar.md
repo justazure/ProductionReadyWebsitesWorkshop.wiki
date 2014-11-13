@@ -5,13 +5,13 @@
 1. [[Setup]]
 
 ##Deployment##
-[[Deployment]]
-[[Staging Slots]]
+1. [[Deployment]]
+1. [[Staging Slots]]
 
 ##Stuff##
-[[Traffic Manager]]
-[[Configuration Management]]
+1. [[Traffic Manager]]
+1. [[Configuration Management]]
 
 ##Troubleshooting##
-[[Capturing Log Information]]
-[[Capturing Diagnostic Information]]
+1. [[Capturing Log Information]]
+1. [[Capturing Diagnostic Information]]
