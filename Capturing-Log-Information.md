@@ -1,8 +1,14 @@
 ###Logging Code###
 
 1. Locate the HomeController.cs file in the Controllers folder
+
 1. Add a using statement for System.Diagnostics
+  ```
+  using System.Diagnostics
+  ```
+
 1. Locate the Index action method
+
 1. Add three trace statement with different trace levels
 
   ```csharp
