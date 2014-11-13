@@ -29,7 +29,7 @@
 
 ###View Log Output in Visual Studio###
 
-For many developing on the Microsoft Stack the first instinct may be to look inside of Visual Studio. If you open server explorer and open the Azure node (this requires you to have set up access to your Azure account). Open the Websites node and locate EastWebsitesWorkshopUNIQIFIER. Inside of that folder you will see a Log Files folder, but if you expand it, the only entry is Git. This contains your deployment logs, but not your runtime trace logs. The reason for this is that storing log information is turned off by default. Lets go visit the portal and get that turned on.
+For many developing on the Microsoft Stack the first instinct may be to look inside of Visual Studio. If you open server explorer and open the Azure node (this requires you to have set up access to your Azure account). Open the Websites node and locate EastWebsitesWorkshopNNN. Inside of that folder you will see a Log Files folder, but if you expand it, the only entry is Git. This contains your deployment logs, but not your runtime trace logs. The reason for this is that storing log information is turned off by default. Lets go visit the portal and get that turned on.
 
 1. Visit the configure tab of your website 
 
