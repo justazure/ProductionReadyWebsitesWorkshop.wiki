@@ -1,9 +1,10 @@
-###Logging Code###
+### Logging Code
 
-1. Locate the HomeController.cs file in the Controllers folder
+1. Locate the `HomeController.cs` file in the Controllers folder
 
 1. Add a using statement for System.Diagnostics
-  ```
+
+  ```csharp
   using System.Diagnostics
   ```
 
@@ -27,7 +28,7 @@
   azure site swap -q WestSimpleWebsiteNNN`
   ```
 
-###View Log Output in Visual Studio###
+### View Log Output in Visual Studio
 
 For many developing on the Microsoft Stack the first instinct may be to look inside of Visual Studio. If you open server explorer and open the Azure node (this requires you to have set up access to your Azure account). Open the Websites node and locate EastWebsitesWorkshopNNN. Inside of that folder you will see a Log Files folder, but if you expand it, the only entry is Git. This contains your deployment logs, but not your runtime trace logs. The reason for this is that storing log information is turned off by default. Lets go visit the portal and get that turned on.
 
@@ -38,6 +39,7 @@ For many developing on the Microsoft Stack the first instinct may be to look ins
 1. Set Application Logging (File System) to ON. Once that is enabled, you can set the logging level. Set that to information and hit the save button on the bottom of the page
 
   > With most things you do in the portal there is a quick command line alternative in this case it is
+
     ```dos
     azure site log set -a -o file -l error
     ```
@@ -46,11 +48,11 @@ For many developing on the Microsoft Stack the first instinct may be to look ins
 
 1. Go back to the Log Files folder inside of solution explorer and refresh
 
-1. Open the subfolder titled Application. 
+1. Open the subfolder titled Application
 
-1. Double click on the file named with the pattern of guid.txt 
+1. Double click on the file named with the pattern of guid.txt
 
-###View Log Output in Kudu Console###
+### View Log Output in Kudu Console
 
 1. Copy your url  
    
@@ -64,23 +66,25 @@ For many developing on the Microsoft Stack the first instinct may be to look ins
    https://EastWebsitesWorkshopNNN.scm.azurewebsites.net
    ``` 
 
-1. Visit the menu item Debug console -> power shell. 
+1. Visit the menu item Debug console -> power shell
 
-1. Click through the LogFiles item in the file system view. 
+1. Click through the LogFiles item in the file system view
   
    > This should look familiar as this is the view of the file system that was being exposed in Visual Studio. Click through to Application and you will see the same guid.txt file that we viewed before. This user interface gives you options to download, edit, and delete this file. 
 
-###View Log Output at the Command Line###
+### View Log Output at the Command Line
 
 1. `azure site log tail`
+
   > This will show log messages as they occur. If you are looking for something specific you can provide a filter as well `azure site log tail -f error` will show you logs containing the text error
 
 1. Optionally you can see logs from one of your deployment slots
+
   ```dos
   azure site log tail --slot staging
   ```
 
-###Log History###
+### Log History
 
 1. Go back to the portal and visit the configuration tab of your website
 
@@ -88,14 +92,16 @@ For many developing on the Microsoft Stack the first instinct may be to look ins
 The other option is Table Storage. With table storage, the will be on entry for each log event. This is more useful for querying data than the file/blob format.
 
 1. Turn on the table storage item and set up storage.
+
   > You may need to create a storage account, there is not an option (currently) on this dialog for creating a storage account. Set the Windows Azure Table option to create new table. The table name field will be auto populated by prefixing your website name with “wawsapplogtable”. Most likely this has created an invalid table name. **Containers in Windows Azure Storage are only permitted to have names with all lowercase letters**. Go ahead and change the upper case letters to lower case and click the check box to continue. Once the dialog is dismissed hit the save button in the bottom of the portal.
 
-####Log History in Visual Studio####
-1. Open the Storage node. In this node you should see the storage account created earlier. 
+#### Log History in Visual Studio
 
-1. Open the Tables node and you will see the table used for storing logs. 
+1. Open the Storage node. In this node you should see the storage account created earlier.
 
-1. Double click on that to see your data.
+1. Open the Tables node and you will see the table used for storing logs
 
-####Log History outside of Visual Studio####
+1. Double click on that to see your data
+
+#### Log History outside of Visual Studio
 When working with storage items like this is where the 3rd party tools like Azure Management Studio really shine. They add a lot of capability to interacting with these logs. 
