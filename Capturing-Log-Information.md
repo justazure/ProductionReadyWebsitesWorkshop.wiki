@@ -17,32 +17,17 @@
   Trace.TraceError("This is an error level log statement”);
   ```
 
-Trace statements are nothing new, they have been with us since the first versions of ASP.NET. You can reason about them as if they were firing a trace event and some listeners need to be in place to see these events. If you are debugging inside Visual Studio, VS will become a listener and show trace information in the output window. Since this series is about “production ready”, we are not going to endorse attaching VS to your production instances to get information. Yes that has been made possible with recent releases, but (in the author’s opinion) that should be an absolute last resort. There is an listener that has been created to work inside the Azure environment. In the VM or Cloud Services environment, you would need to configure this listener in your web.config. This would look something like:
+1. Deploy changes
 
+  ```dos
+  git commit -am “add trace statements to index action”`
+  git push staging-east master`
+  git push staging-west master`
+  azure site swap -q EastSimpleWebsiteNNN`
+  azure site swap -q WestSimpleWebsiteNNN`
+  ```
 
-  <system.diagnostics>
-    <trace>
-      <listeners>
-        <add type="Microsoft.WindowsAzure.Diagnostics.DiagnosticMonitorTraceListener, Microsoft.WindowsAzure.Diagnostics, Version=2.4.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35"
-          name="AzureDiagnostics">
-          <filter type="" />
-        </add>
-      </listeners>
-    </trace>
-  </system.diagnostics> 
-
-The websites team has the advantage of knowing that you are deploying a website and you are deploying in Azure. So, this trace listener has been added at the machine.config level so that you do not have to worry about setting this up. It is there out of the box.
-
-Show me the data.
-First we need to deploy the updates with the trace statements inside of our action method.
-git add .
-git commit -m “add trace statements to index action”
-git push staging-east master
-git push staging-west master
-azure site swap -q EastSimpleWebsiteNNN
-azure site swap -q WestSimpleWebsiteNNN
-
-There are many ways to get to this log information. We will go through several of them below:
+###View Log Output###
 
 For many developing on the Microsoft Stack the first instinct may be to look inside of Visual Studio. If you open server explorer and open the Azure node (this requires you to have set up access to your Azure account). Open the Websites node and locate EastWebsitesWorkshopUNIQIFIER. Inside of that folder you will see a Log Files folder, but if you expand it, the only entry is Git. This contains your deployment logs, but not your runtime trace logs. The reason for this is that storing log information is turned off by default. Lets go visit the portal and get that turned on.
 
