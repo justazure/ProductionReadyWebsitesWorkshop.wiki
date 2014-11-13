@@ -8,15 +8,15 @@ Initially we want to have some setting that will work for local development. Her
   > This will be our default value for this setting. We will have overrides for each environment
 
 ####Make the location available to the view####
-1. Add `using System.Configuration` to your HomeController.cs file
+1. Add `using System.Configuration` to your `HomeController.cs` file
 
 1. Edit the Index action to include
 
-  ```
+  ```csharp
   ViewBag.Location = ConfigurationManager.AppSettings["location"];
   ```
 
-1. Edit the Index.cshtml file in the `Views/Home` directory. Add the following line just below the `<h1>` containing ASP.NET.
+1. Edit the `Index.cshtml` file in the `Views/Home` directory. Add the following line just below the `<h1>` containing ASP.NET.
 
 `<p> Location: @ViewBag.Location </p>`
 
