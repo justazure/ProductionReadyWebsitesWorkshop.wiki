@@ -29,7 +29,9 @@ Now we want to add some failover to out site. You will find that much of the pro
   1. Copy the git command for adding the remote to the clipboard
   1. Paste into an editor and change the remote name to staging-west
 
-    ```git remote add staging-west https://dburtonaz@westsimplewebsite-staging.scm.azurewebsites.net:443/WestSimpleWebsite.git```
+    ```
+    git remote add staging-west https://dburtonaz@westsimplewebsite-staging.scm.azurewebsites.net:443/WestSimpleWebsite.git
+    ```
 
 1. Deploy to staging
   1. Return to the command line in the directory that is the root of the repository. (This should also be the folder that contains the .sln file)
