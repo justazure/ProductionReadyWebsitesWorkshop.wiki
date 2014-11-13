@@ -1,9 +1,9 @@
 [[Home]]
 
-1. ##Getting Started##
+1. **Getting Started**
   1. [[Prerequisites]]
   1. [[Setup]]
-1. ##Deployment##
+1. **Deployment**
   1. [[Deployment]]
   1. [[Staging Slots]]
 
