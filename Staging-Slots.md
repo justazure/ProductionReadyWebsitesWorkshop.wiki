@@ -1,4 +1,5 @@
-Placeholder
+Upgrade the hosting plan
+_____
 
 1. Return to the portal and the dashboard for EastSimpleWebsiteNNN
 
@@ -22,11 +23,17 @@ Placeholder
 
   ![](https://github.com/justazure/ProductionReadyWebsitesWorkshop/blob/master/images/SaveHostingPlan.png)
 
-1. Add the staging slot again
-  1. Return to the dashboard for the site
-  1. Select Add new deployment slot from the quick glance menu
-  1. Give the deployment slot a name of staging
-  1. Select the option to clone the configuration from the existing site. We do not currently have any configuration in this location, but is most cases this is the process you would follow.
+
+Adding the staging slot
+_____
+
+1. Return to the dashboard for the site
+
+1. Select Add new deployment slot from the quick glance menu
+
+1. Give the deployment slot a name of staging
+
+1. Select the option to clone the configuration from the existing site. We do not currently have any configuration in this location, but is most cases this is the process you would follow.
 
 1. You are returned to your list of websites. If you expand the website, you will see the new staging slot listed. Select the staging slot.
 
@@ -53,11 +60,13 @@ Placeholder
 1. Select Swap from the menu at the bottom of the screen
 
 
-Cleanup
-- remove git repository from the production deployment slot
-- select the EastSimpleSite from the menu on the left
-  - verify that the dashboard does not show the staging slot
-- in the quick glance menu select delete git repository
+Cleanup - Optional
+_____
+
+1.  remove git repository from the production deployment slot
+1.  select the EastSimpleSite from the menu on the left
+  > verify that the dashboard does not show the staging slot
+1. in the quick glance menu select delete git repository
 
 
 
