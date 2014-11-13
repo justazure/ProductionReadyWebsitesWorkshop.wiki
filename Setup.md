@@ -32,6 +32,3 @@ The focus of this workshop is going to be on implementing features available to 
   1. `git commit -m "initial repository"`
 
 
-
-[Next -> Deployment](https://github.com/justazure/ProductionReadyWebsitesWorkshop/wiki/Deployment)
-
