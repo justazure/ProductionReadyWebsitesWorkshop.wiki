@@ -79,6 +79,12 @@ The other option is Table Storage. With table storage, the will be on entry for 
 1. Turn on the table storage item and set up storage.
   > You may need to create a storage account, there is not an option (currently) on this dialog for creating a storage account. Set the Windows Azure Table option to create new table. The table name field will be auto populated by prefixing your website name with “wawsapplogtable”. Most likely this has created an invalid table name. Containers in Windows Azure Storage are only permitted to have names with all lowercase letters. Go ahead and change the upper case letters to lower case and click the check box to continue. Once the dialog is dismissed hit the save button in the bottom of the portal.
 
-Viewing data in the log table has many options as well. Once again, you can get a simplistic view of the data inside Visual Studio. That is enough for validation for the sake of working through the lab. Open the Azure Node in the Server Explorer. Open the Storage node. In this node you should see the storage account created earlier. Open the Tables node and you will see the table used for storing logs. Double click on that to see your data.
+####Log History in Visual Studio####
+1. Open the Storage node. In this node you should see the storage account created earlier. 
 
+1. Open the Tables node and you will see the table used for storing logs. 
+
+1. Double click on that to see your data.
+
+####Log History outside of Visual Studio####
 When working with storage items like this is where the 3rd party tools like Azure Management Studio really shine. They add a lot of capability to interacting with these logs. 
