@@ -52,21 +52,32 @@ For many developing on the Microsoft Stack the first instinct may be to look ins
 
 ###View Log Output in Kudu Console###
 
-1. Copy your url  EastWebsitesWorkshopUNIQUIFIER.azurewebsites.net paste in a new tab and change to https://EastWebsitesWorkshopUNIIQUIFIER.scm.azurewebsites.net 
+1. Copy your url  
+   
+   ```
+   EastWebsitesWorkshopNNN.azurewebsites.net
+   ``` 
+   
+   paste in a new tab and change to 
+   
+   ```
+   https://EastWebsitesWorkshopNNN.scm.azurewebsites.net
+   ``` 
 
 1. Visit the menu item Debug console -> power shell. 
 
 1. Click through the LogFiles item in the file system view. 
-  > This should look familiar as this is the view of the file system that was being exposed in Visual Studio. Click through to Application and you will see the same guid.txt file that we viewed before. This user interface gives you options to download, edit, and delete this file. 
+  
+   > This should look familiar as this is the view of the file system that was being exposed in Visual Studio. Click through to Application and you will see the same guid.txt file that we viewed before. This user interface gives you options to download, edit, and delete this file. 
 
 ###View Log Output at the Command Line###
 
 1. `azure site log tail`
-  > This will show log messages as they occur. If you are looking for something specific you can provide a filter as well
+  > This will show log messages as they occur. If you are looking for something specific you can provide a filter as well `azure site log tail -f error` will show you logs containing the text error
 
-1. Optionally you can set the error level you would like to see
+1. Optionally you can see logs from one of your deployment slots
   ```dos
-  azure site log tail -f error
+  azure site log tail --slot staging
   ```
 
 ###Log History###
@@ -77,7 +88,7 @@ For many developing on the Microsoft Stack the first instinct may be to look ins
 The other option is Table Storage. With table storage, the will be on entry for each log event. This is more useful for querying data than the file/blob format.
 
 1. Turn on the table storage item and set up storage.
-  > You may need to create a storage account, there is not an option (currently) on this dialog for creating a storage account. Set the Windows Azure Table option to create new table. The table name field will be auto populated by prefixing your website name with “wawsapplogtable”. Most likely this has created an invalid table name. Containers in Windows Azure Storage are only permitted to have names with all lowercase letters. Go ahead and change the upper case letters to lower case and click the check box to continue. Once the dialog is dismissed hit the save button in the bottom of the portal.
+  > You may need to create a storage account, there is not an option (currently) on this dialog for creating a storage account. Set the Windows Azure Table option to create new table. The table name field will be auto populated by prefixing your website name with “wawsapplogtable”. Most likely this has created an invalid table name. **Containers in Windows Azure Storage are only permitted to have names with all lowercase letters**. Go ahead and change the upper case letters to lower case and click the check box to continue. Once the dialog is dismissed hit the save button in the bottom of the portal.
 
 ####Log History in Visual Studio####
 1. Open the Storage node. In this node you should see the storage account created earlier. 
