@@ -7,10 +7,10 @@
   1. [[Deployment]]
   1. [[Staging Slots]]
 
-##Infrastructure##
-1. [[Traffic Manager]]
-1. [[Configuration Management]]
+1. **Infrastructure**
+  1. [[Traffic Manager]]
+  1. [[Configuration Management]]
 
-##Troubleshooting##
-1. [[Capturing Log Information]]
-1. [[Capturing Diagnostic Information]]
+1. **Troubleshooting**
+  1. [[Capturing Log Information]]
+  1. [[Capturing Diagnostic Information]]
