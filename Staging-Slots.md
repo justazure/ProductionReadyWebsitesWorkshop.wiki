@@ -1,5 +1,4 @@
-Upgrade the hosting plan
-_____
+###Upgrade the hosting plan###
 
 1. Return to the portal and the dashboard for EastSimpleWebsiteNNN
 
@@ -24,8 +23,7 @@ _____
   ![](https://github.com/justazure/ProductionReadyWebsitesWorkshop/blob/master/images/SaveHostingPlan.png)
 
 
-Adding the staging slot
-_____
+###Adding the staging slot###
 
 1. Return to the dashboard for the site
 
@@ -60,8 +58,7 @@ _____
 1. Select Swap from the menu at the bottom of the screen
 
 
-Cleanup - Optional
-_____
+###Cleanup - Optional###
 
 1.  remove git repository from the production deployment slot
 1.  select the EastSimpleSite from the menu on the left
