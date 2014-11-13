@@ -1,14 +1,14 @@
 ### Logging Code
 
-1. Locate the `HomeController.cs` file in the Controllers folder
+1. Locate the `HomeController.cs` file in the `Controllers` folder
 
-1. Add a using statement for System.Diagnostics
+1. Add a `using` statement for `System.Diagnostics`
 
   ```csharp
   using System.Diagnostics
   ```
 
-1. Locate the Index action method
+1. Locate the `Index` action method
 
 1. Add three trace statement with different trace levels
 
@@ -30,15 +30,15 @@
 
 ### View Log Output in Visual Studio
 
-For many developing on the Microsoft Stack the first instinct may be to look inside of Visual Studio. If you open server explorer and open the Azure node (this requires you to have set up access to your Azure account). Open the Websites node and locate EastWebsitesWorkshopNNN. Inside of that folder you will see a Log Files folder, but if you expand it, the only entry is Git. This contains your deployment logs, but not your runtime trace logs. The reason for this is that storing log information is turned off by default. Lets go visit the portal and get that turned on.
+For many developing on the Microsoft Stack, the first instinct may be to look inside of Visual Studio. Open server explorer and open the Azure node (this requires you to have set up access to your Azure account). Open the Websites node and locate EastWebsitesWorkshopNNN. Inside of that folder you will see a Log Files folder, but if you expand it, the only entry is Git. This contains your deployment logs, but not your runtime trace logs. The reason for this is that storing log information is turned off by default. Let's go visit the portal and get that turned on.
 
 1. Visit the configure tab of your website 
 
-1. Scroll down the the section with the title of Application Diagnostics. What we were trying to view inside of Visual Studio was the output to a log file. The setting that correlates to that is Application Logging (File System). 
+1. Scroll down the the section with the title of _Application Diagnostics_. What we were trying to view inside of Visual Studio was the output to a log file. The setting that correlates to that is _Application Logging (File System)_. 
 
-1. Set Application Logging (File System) to ON. Once that is enabled, you can set the logging level. Set that to information and hit the save button on the bottom of the page
+1. Set _Application Logging (File System)_ to ON. Once that is enabled, you can set the logging level. Set that to information and hit the save button on the bottom of the page.
 
-  > With most things you do in the portal there is a quick command line alternative in this case it is
+  > With most things you do in the portal there is a quick command line alternative. In this case it is:
 
     ```dos
     azure site log set -a -o file -l error
@@ -48,9 +48,9 @@ For many developing on the Microsoft Stack the first instinct may be to look ins
 
 1. Go back to the Log Files folder inside of solution explorer and refresh
 
-1. Open the subfolder titled Application
+1. Open the subfolder titled _Application_
 
-1. Double click on the file named with the pattern of guid.txt
+1. Double click on the file named with the pattern of `guid.txt`
 
 ### View Log Output in Kudu Console
 
@@ -70,7 +70,7 @@ For many developing on the Microsoft Stack the first instinct may be to look ins
 
 1. Click through the LogFiles item in the file system view
   
-   > This should look familiar as this is the view of the file system that was being exposed in Visual Studio. Click through to Application and you will see the same guid.txt file that we viewed before. This user interface gives you options to download, edit, and delete this file. 
+   > This should look familiar as this is the view of the file system that was being exposed in Visual Studio. Click through to Application and you will see the same `guid.txt` file that we viewed before. This user interface gives you options to download, edit, and delete this file. 
 
 ### View Log Output at the Command Line
 
@@ -104,4 +104,4 @@ The other option is Table Storage. With table storage, the will be on entry for 
 1. Double click on that to see your data
 
 #### Log History outside of Visual Studio
-When working with storage items like this is where the 3rd party tools like Azure Management Studio really shine. They add a lot of capability to interacting with these logs. 
+Working with storage items like this one is where the 3rd party tools like Azure Management Studio really shine. They add a lot of capability to interacting with these logs.
