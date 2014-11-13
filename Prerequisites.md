@@ -6,8 +6,3 @@ The elements of this hands on lab were developed with the following tools and ve
 - [Azure SDK v2.4](http://azure.microsoft.com/en-us/downloads/) 
 - [node.js v0.10.33](http://nodejs.org/)
 - [Azure Cross Platform Command Line Tools v 0.8.11](http://azure.microsoft.com/en-us/documentation/articles/xplat-cli/)
-
-
-[Next -> Setup](https://github.com/justazure/ProductionReadyWebsitesWorkshop/wiki/Setup)
-
-[[Home]]
