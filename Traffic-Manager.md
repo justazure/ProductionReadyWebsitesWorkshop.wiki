@@ -62,6 +62,6 @@ Now we want to add some failover to out site. You will find that much of the pro
 
     > This endpoint monitoring is simply looking for a success status to be returned from the configured endpoint. The default value here is `/`. If The data center goes down this endpoint will work just fine. However, if you take the site offline through the portal, the a maintenance page will be served up by Azure Websites. Since the maintenance page will be returned with a 200 status, this will appear to be an available endpoint to traffic manager. Since you are not likely to consider the maintenance page to indicate your site is available, we need to change this value to something that will return an error code when the site is under maintenance.
 
-1. Note the domain name indicated at the top of the configuration page. This is the domain that you will need to provide a cname map to for setting up a custom domain.
+1. Note the domain name indicated at the top of the configuration page. This is the domain that you will need to provide a CNAME map to for setting up a custom domain.
 
   > SimpleWebsiteNNN.trafficmanager.net
