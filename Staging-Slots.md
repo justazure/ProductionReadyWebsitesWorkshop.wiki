@@ -60,10 +60,20 @@
 
 ###Cleanup - Optional###
 
-1.  remove git repository from the production deployment slot
-1.  select the EastSimpleSite from the menu on the left
+Remove git repository from the production deployment slot
+
+1. Select the EastSimpleSite from the menu on the left
+
   > verify that the dashboard does not show the staging slot
-1. in the quick glance menu select delete git repository
+
+1. In the quick glance menu, select delete git repository
+
+1. From a command prompt in your repository root, remove the Azure remote
+
+  ```dos
+  git remote remove azure
+  ```
+
 
 
 
