@@ -10,11 +10,11 @@ Now we want to add some failover to out site. You will find that much of the pro
   1. Set the site name to WestSimpleWebsiteNNN
   1. Add this website to a standard hosting plan in the West US Location. (You can set it up as a free hosting plan. In the next step we will be adding the staging slot which will require the standard hosting plan. )
   
-  > This is the same process we followed to create EastSimpleWebsiteNNN
+    > This is the same process we followed to create EastSimpleWebsiteNNN
 
-1. Once the website is created. Click on the website name in the list of websites.
+1. Once the website is created, click on the website name in the list of websites
 
-1. Click on the dashboard tab for the website.
+1. Click on the dashboard tab for the website
 
 1. Select Add a new deployment slot from the quick glance menu
   1. Name the slot staging
@@ -29,16 +29,15 @@ Now we want to add some failover to out site. You will find that much of the pro
   1. Copy the git command for adding the remote to the clipboard
   1. Paste into an editor and change the remote name to staging-west
 
-  > `git remote add staging-west https://dburtonaz@westsimplewebsite-staging.scm.azurewebsites.net:443/WestSimpleWebsite.git`
+    ```git remote add staging-west https://dburtonaz@westsimplewebsite-staging.scm.azurewebsites.net:443/WestSimpleWebsite.git```
 
 1. Deploy to staging
   1. Return to the command line in the directory that is the root of the repository. (This should also be the folder that contains the .sln file)
-  1. execute `git push staging-west master`
+  1. Execute `git push staging-west master`
 
 1. Select WestSimpleWebsiteNNN from the list of websites
 
-1. Select swap from the menu at the bottom to push the staging deployment to production.
-
+1. Select swap from the menu at the bottom to push the staging deployment to production
 
 ###Setup Traffic Manager###
 
@@ -59,25 +58,10 @@ Now we want to add some failover to out site. You will find that much of the pro
 1. Select Configure menu item
   1. Ensure that the order is set correctly in the load balancing settings
   1. Setup a monitoring endpoint
-    1. Change the Relative path and file name to be /home/index
+    Change the Relative path and file name to be `/home/index`
 
-    > This endpoint monitoring is simply looking for a success status to be returned from the configured endpoint. The default value here is /. If The data center goes down this endpoint will work just fine. However, if you take the site offline through the portal, the a maintenance page will be served up by Azure Websites. Since the maintenance page will be returned with a 200 status, this will appear to be an available endpoint to traffic manager. Since you are not likely to consider the maintenance page to indicate your site is available, we need to change this value to something that will return an error code when the site is under maintenance.
+    > This endpoint monitoring is simply looking for a success status to be returned from the configured endpoint. The default value here is `/`. If The data center goes down this endpoint will work just fine. However, if you take the site offline through the portal, the a maintenance page will be served up by Azure Websites. Since the maintenance page will be returned with a 200 status, this will appear to be an available endpoint to traffic manager. Since you are not likely to consider the maintenance page to indicate your site is available, we need to change this value to something that will return an error code when the site is under maintenance.
 
 1. Note the domain name indicated at the top of the configuration page. This is the domain that you will need to provide a cname map to for setting up a custom domain.
 
-> SimpleWebsiteNNN.trafficmanager.net
-
-
-
-
-
-
-
-
-
-
-1. Select  
-
-
-
-
+  > SimpleWebsiteNNN.trafficmanager.net
