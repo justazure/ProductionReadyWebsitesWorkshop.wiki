@@ -1,17 +1,17 @@
+###Logging Code###
 
-The first place we are going to start is getting access to the trace log information that you provide inside of your code. From the code perspective, we will need to add some trace statements in our application. Since this a simple application, we will add these statements to the Home Controller inside the Index action. This will allow us to trigger these trace statements easily.
+1. Locate the HomeController.cs file in the Controllers folder
+1. Add a using statement for System.Diagnostics
+1. Locate the Index action method
+1. Add three trace statement with different trace levels
 
-First add the code.
+  ```csharp
+  Trace.TraceInformation("This is an information level log statement");
+  Trace.TraceWarning("This is a warning level log statement");
+  Trace.TraceError("This is an error level log statement”);
+  ```
 
-- locate the HomeController.cs file in the Controllers folder
-- add a using statement for System.Diagnostics
-- locate the Index action method
-- Add three trace statement with different trace levels
-  `Trace.TraceInformation("This is an information level log statement");`
-  `Trace.TraceWarning("This is a warning level log statement");`
-  `Trace.TraceError("This is an error level log statement”);`
-
-Trace statements are nothing new, they have been with us since the first versions of asp.net. You can reason about them as if they were firing a trace event and some listeners need to be in place to see these events. If you are debugging inside Visual Studio, VS will become a listener and show trace information in the output window. Since this series is about “production ready”, we are not going to endorse attaching VS to your production instances to get information. Yes that has been made possible with recent releases, but (in the author’s opinion) that should be an absolute last resort. There is an listener that has been created to work inside the Azure environment. In the VM or Cloud Services environment, you would need to configure this listener in your web.config. This would look something like:
+Trace statements are nothing new, they have been with us since the first versions of ASP.NET. You can reason about them as if they were firing a trace event and some listeners need to be in place to see these events. If you are debugging inside Visual Studio, VS will become a listener and show trace information in the output window. Since this series is about “production ready”, we are not going to endorse attaching VS to your production instances to get information. Yes that has been made possible with recent releases, but (in the author’s opinion) that should be an absolute last resort. There is an listener that has been created to work inside the Azure environment. In the VM or Cloud Services environment, you would need to configure this listener in your web.config. This would look something like:
 
 
   <system.diagnostics>
