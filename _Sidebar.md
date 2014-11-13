@@ -1,12 +1,11 @@
 [[Home]]
 
-##Getting Started##
-1. [[Prerequisites]]
-1. [[Setup]]
-
-##Deployment##
-1. [[Deployment]]
-1. [[Staging Slots]]
+1. ##Getting Started##
+  1. [[Prerequisites]]
+  1. [[Setup]]
+1. ##Deployment##
+  1. [[Deployment]]
+  1. [[Staging Slots]]
 
 ##Infrastructure##
 1. [[Traffic Manager]]
