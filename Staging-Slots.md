@@ -58,21 +58,7 @@
 1. Select Swap from the menu at the bottom of the screen
 
 
-###Cleanup - Optional###
 
-Remove the ability to deploy directly to production.
-
-1. Select the EastSimpleSite from the menu on the left
-
-  > verify that the dashboard does not show the staging slot
-
-1. In the quick glance menu, select delete git repository
-
-1. From a command prompt in your repository root, remove the Azure remote
-
-  ```dos
-  git remote remove azure
-  ```
 
 
 
