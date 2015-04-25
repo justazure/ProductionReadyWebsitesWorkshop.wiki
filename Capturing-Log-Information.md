@@ -15,7 +15,7 @@
   ```csharp
   Trace.TraceInformation("This is an information level log statement");
   Trace.TraceWarning("This is a warning level log statement");
-  Trace.TraceError("This is an error level log statement”);
+  Trace.TraceError("This is an error level log statement");
   ```
 
 1. Deploy changes
