@@ -59,10 +59,10 @@ Now the problem is that when you visit either of your endpoints, the location wi
 1. Scroll down to the app settings area
 
 1. Add an entry with key of location and a value that lets you know where the code is running
-  1. East Production
-  1. East Staging
-  1. West Production
-  1. West Staging
+  1. East
+  1. West
+
+  > Note that we are not populating staging and production differently. This is because when configuring through the portal the entire site is swapped including the configuration. There is an option to make configuration sticky to the environment from the command line. This is left as an exercise for the reader.
 
 1. Hit the save button on the bottom toolbar
 
